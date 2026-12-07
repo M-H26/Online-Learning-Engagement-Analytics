@@ -1,6 +1,6 @@
 # Dataset
 Data/
-
+reports/
 # Python
 __pycache__/
 *.py[cod]
