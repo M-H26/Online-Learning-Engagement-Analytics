@@ -1,4 +1,3 @@
-
 pandas
 numpy
 matplotlib
@@ -6,4 +5,7 @@ seaborn
 scipy
 statsmodels
 scikit-learn
+tqdm
 jupyter
+streamlit
+plotly
